@@ -22,7 +22,8 @@ const Footer = () => {
                 height: 32, width: 'auto', objectFit: 'contain',
               }} />
             </div>
-            <p style={{ color: '#64748B', fontSize: '0.875rem', lineHeight: 1.7 }}>
+            {/* keep-all: the CJK line breaks only at the spaces around ×, never inside a term */}
+            <p style={{ color: '#64748B', fontSize: '0.875rem', lineHeight: 1.7, wordBreak: 'keep-all' }}>
               {t('footer.companyDesc')}
             </p>
             <a href={X_URL} target="_blank" rel="noopener noreferrer" className="footer-social"
