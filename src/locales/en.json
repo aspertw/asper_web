@@ -42,7 +42,7 @@
       "tag": "Why Asper",
       "title": "What we've done so far",
       "siteLabel": "Site",
-      "site": "ASPER\u00a0Gate is in use at a semiconductor plant.",
+      "site": "Our plastic identification service is live at a semiconductor plant.",
       "patentsLabel": "Patents",
       "patents": "Two Taiwan invention patents: I933135 and I906713.",
       "googleLabel": "Collaboration",
@@ -120,7 +120,7 @@
   },
   "partners": {
     "title": "Partners & Research",
-    "subtitle": "Building the circular economy together. We are looking for investment partners, site partners, and recycling partners.",
+    "subtitle": "Building the circular economy together. We are looking for site partners and recycling partners.",
     "tag": "Ecosystem",
     "logoWall": "Partner sites",
     "formTitle": "Become a Partner",
